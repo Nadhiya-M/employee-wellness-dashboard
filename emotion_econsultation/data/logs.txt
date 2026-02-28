@@ -1,0 +1,25 @@
+I feel very stressed and overwhelmed with my work
+ | Positive | Anxious 😰
+I feel stressed and overwhelmed | Neutral | Anxious 😰
+I am very happy today
+ | Positive | Happy 😊
+I feel like I want to die
+ | Neutral | Neutral 😐
+நான் மிகவும் மன அழுத்தத்தில் இருக்கிறேன்
+ | Positive | Anxious 😰
+मैं बहुत दुखी हूँ
+ | Negative | Sad 😢
+என் வேலை காரணமாக நான் மிகவும் பதட்டமாக இருக்கிறேன்
+ | Positive | Neutral 😐
+எனக்கு என்ன செய்வது என்று புரியவில்லை
+ | Neutral | Neutral 😐
+मैं बहुत ज्यादा दबाव महसूस कर रहा हूँ
+ | Positive | Neutral 😐
+मैं बहुत ज्यादा दबाव महसूस कर रहा हूँ
+ | Neutral | Anxious 😰
+मैं काम के कारण बहुत तनाव में हूँ
+ | Neutral | Anxious 😰
+I am very happy today | Positive | Happy 😊
+I want to die | Neutral | Neutral 😐
+நான் மிகவும் சோகமாக இருக்கிறேன் | Negative | Sad 😢
+நான் மிகவும் சோகமாக இருக்கிறேன் | Negative | Sad 😢
